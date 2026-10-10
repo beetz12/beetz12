@@ -76,7 +76,7 @@
 ## Currently Working On
 
 ### Chief AI Officer @ NexAI Advisors
-Building AI-powered development frameworks that let startups ship products in **8 weeks instead of 8 months**. I'm architecting workflows with Claude Opus 4.8 and Gemini that transform how growth-stage companies ($10M-$100M revenue) approach rapid prototyping.
+Building AI-powered development frameworks that let startups ship products in **8 weeks instead of 8 months**. I'm architecting workflows with Claude Opus 4.8 and Gemini that transform how small businesses and agencies approach rapid prototyping.
 
 Our open-source resources live at [github.com/nex-aiadvisors](https://github.com/nex-aiadvisors) — start with the [Agent Spend Starter Kit](https://github.com/nex-aiadvisors/agent-spend-starter-kit), the caps, stop conditions, and model-routing rules we use to keep autonomous AI runs accountable.
 
@@ -231,5 +231,5 @@ I'm open to opportunities where I can make an impact:
 ---
 
 <div align="center">
-  <i>AWS Certified AI Practitioner | 17+ Years Experience | Marathoner (2:36 PR)</i>
+  <i>19 Years Experience | Marathoner (2:36 PR)</i>
 </div>
