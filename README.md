@@ -92,6 +92,13 @@ AI-powered product photography SaaS that I built from scratch. Upload 1 product 
 
 ## Featured Projects
 
+### [Rushes](https://github.com/beetz12/rushes) - Open Source Loom Alternative for Mac **[OPEN SOURCE]**
+> Records screen, camera, mic and system audio as four separate files on one clock, so you can edit each track. Local-first, Apache-2.0, with a CLI and an MCP server so AI agents can record and edit too. | [GitHub](https://github.com/beetz12/rushes) | [Coming from Loom](https://github.com/beetz12/rushes/blob/main/docs/coming-from-loom.md)
+
+**Tech Stack:** Swift (ScreenCaptureKit, AVFoundation), Electron, TypeScript, MCP
+
+---
+
 ### [pFrame.ai](https://pframe.ai) - AI Product Photography SaaS **[LIVE]**
 > Solo-built functional SaaS in 8 weeks. Upload one product photo, get 100+ professional images across multiple scenes.
 
